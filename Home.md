@@ -13,9 +13,10 @@ and some libraries installed on your system (you can use apt-get install):
 
 To run the code you need to install catkin workspace first:
 
+1. Source ROS kinetic workspace (e.g. source /opt/ros/kinetic/setup.bash)
 1. Download https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/barretthand_sim_setup.sh
 
-2. Change permission of the script, so you can execute it (eg. chmod 755 barretthand_sim_setup.sh)
+2. Change permission of the script, so you can execute it (e.g. chmod 755 barretthand_sim_setup.sh)
 
 3. Run the script. It takes one arg: name of directory where the new workspace will be installed (e.g. ./barretthand_sim_setup.sh ws_bh_sim)
 
