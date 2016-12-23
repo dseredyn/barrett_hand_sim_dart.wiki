@@ -11,6 +11,8 @@ and some libraries installed on your system (you can use apt-get install):
 - libassimp-dev
 - freeglut3
 
+## Installation
+
 To run the code you need to install catkin workspace first:
 
 1. Source ROS kinetic workspace (e.g. source /opt/ros/kinetic/setup.bash)
@@ -22,4 +24,4 @@ To run the code you need to install catkin workspace first:
 
 4. Packages should be downloaded and compiled automatically. If any error occur, install required libraries listed in the compiler err output (if any).
 
-
+## Running the code
