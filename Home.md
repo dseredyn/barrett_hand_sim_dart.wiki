@@ -45,6 +45,7 @@ You need to source the workspace in every terminal (e.g. source [workspace_top_d
 
 8. Generate query densities (transfer learned grasps to novel objects): rosrun barrett_hand_sim_dart gen_qd.sh
 
+You should also add some visual markers (click "add"->"by topic") to see the models of objects.
 
 
 
